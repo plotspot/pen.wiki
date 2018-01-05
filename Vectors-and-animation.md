@@ -1,0 +1,2 @@
+- https://twitter.com/IBM/status/949351328161124352
+  - how can I make this in Python or something...?
